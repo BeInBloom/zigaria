@@ -2,6 +2,7 @@
 .zig-global-cache/
 zig-out/
 *.o
+captures/
 
 #like reference 
 TShock/
